@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ArthoLipi - AI Expense Tracker",
+  "description": "একটি আধুনিক AI চালিত খরচ ট্র্যাকার যা আপনার প্রতিদিনের খরচ বিশ্লেষণ করে এবং আর্থিক পরামর্শ দেয়।",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

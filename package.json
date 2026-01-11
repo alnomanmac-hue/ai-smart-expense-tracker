@@ -1,0 +1,14 @@
+
+{
+  "name": "artholipi-ai-expense-tracker",
+  "version": "4.5.0",
+  "private": true,
+  "description": "AI-powered expense tracker for smart financial management.",
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "lucide-react": "^0.562.0",
+    "@google/genai": "^1.35.0",
+    "recharts": "^3.6.0"
+  }
+}

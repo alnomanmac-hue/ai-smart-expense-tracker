@@ -1,11 +1,30 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# 💰 অর্থলিপি (ArthoLipi) - AI Expense Tracker
 
-  <h1>Built with AI Studio</h2>
+অর্থলিপি একটি আধুনিক এবং শক্তিশালী AI চালিত ব্যক্তিগত খরচ ট্র্যাকার। এটি ব্যবহারকারীর দৈনন্দিন খরচ বিশ্লেষণ করে এবং Google Gemini AI ব্যবহার করে স্মার্ট আর্থিক পরামর্শ প্রদান করে।
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🚀 ভার্সেল (Vercel) ডিপ্লয়মেন্ট গাইড
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+এই প্রজেক্টটি সরাসরি ভার্সেলে ডিপ্লয় করার জন্য নিচের ধাপগুলো অনুসরণ করুন:
 
-</div>
+1. আপনার কোডটি একটি GitHub রিপোজিটরিতে পুশ করুন।
+2. [Vercel Dashboard](https://vercel.com/dashboard)-এ যান এবং **New Project**-এ ক্লিক করুন।
+3. আপনার রিপোজিটরি সিলেক্ট করুন।
+4. **Environment Variables** সেকশনে নিচের ভেরিয়েবলটি যুক্ত করুন:
+   - **Key:** `API_KEY`
+   - **Value:** (আপনার Google Gemini API Key দিন)
+5. **Deploy** বাটনে ক্লিক করুন।
+
+## ✨ বৈশিষ্ট্যসমূহ
+- **স্মার্ট এন্ট্রি:** বাংলা বা ইংরেজি যেকোনো ভাষায় খরচ লিখলে AI তা বুঝে ক্যাটাগরি সেট করে দেয়।
+- **ডার্ক মোড:** প্রিমিয়াম ডার্ক মোড সাপোর্ট।
+- **AI ফিন্যান্সিয়াল এডভাইজার:** আপনার খরচ বিশ্লেষণ করে সঞ্চয়ের টিপস দেয়।
+- **নিরাপদ ডেটা:** আপনার ডেটা লোকাল স্টোরেজে সেভ থাকে।
+
+## 👨‍💻 ডেভেলপার
+- **নাম:** আব্দুল্লাহ আল-নোমান
+- **ফেইসবুক:** [fb.com/1xNoman](https://www.facebook.com/1xNoman)
+- **হোয়াটস্যঅ্যাপ:** 01580369537
+
+---
+Made with ❤️ by Abdullah Al-Noman
